@@ -1,0 +1,48 @@
+name: mediacms_app
+description: A Flutter app for your self-hosted MediaCMS instance
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Networking
+  http: ^1.1.0
+
+  # State management
+  flutter_riverpod: ^2.2.0
+
+  # Video thumbnails and caching
+  cached_network_image: ^3.2.3
+
+  # Video playback
+  video_player: ^2.6.0
+
+  # Material design icons
+  cupertino_icons: ^1.0.5
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Optional: Uncomment and add your own assets if needed
+  # assets:
+  #   - assets/images/
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
